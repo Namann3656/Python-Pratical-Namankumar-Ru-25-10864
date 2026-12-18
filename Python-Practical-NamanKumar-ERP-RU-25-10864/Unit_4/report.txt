@@ -1,0 +1,6 @@
+--- Server Log Analysis Report ---
+Total Lines: 20
+Total Words: 125
+Total Characters: 1024
+Severity Counts: {'INFO': 12, 'WARNING': 4, 'ERROR': 4}
+Top 5 Words: [('info', 12), ('warning', 4), ('error', 4), ('database', 3), ('connection', 3)]
