@@ -2,7 +2,7 @@
 # Python Programming Practical Assignment
 
 - **Name:** Naman Kumar
-- **Roll Number:** ERP-RU-25-10864
+- **ERP:** RU-25-10864
 
 ## Attempted Questions
 
