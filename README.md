@@ -3,7 +3,6 @@
 
 - **Name:** Naman Kumar
 - **Roll Number:** ERP-RU-25-10864
-- **Total Marks:** 10 Marks (2 programs per unit × 5 units)
 
 ## Attempted Questions
 
